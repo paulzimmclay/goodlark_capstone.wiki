@@ -1,0 +1,1 @@
+[Link to Lucidchart ERD](https://www.lucidchart.com/invitations/accept/60fc7b89-7a47-438d-93bc-ba9d027acb9d)
